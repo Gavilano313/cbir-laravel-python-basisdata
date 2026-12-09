@@ -1,3 +1,2 @@
 # Abaikan isi library virtual environment di dalam folder python
-.venv/
 __pycache__/
